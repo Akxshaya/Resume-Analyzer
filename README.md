@@ -4,7 +4,7 @@ I was applying for Business Analyst and Data Analyst jobs and kept asking myself
 
 The tool reads my resume and a spreadsheet of job descriptions. It gives every job a match score, lists the keywords each job asks for that my resume doesn't have, and feeds a dashboard that shows what the jobs I'm targeting ask for most.
 
-**Live dashboard:** [PASTE YOUR TABLEAU PUBLIC LINK HERE]
+**Live dashboard:** [TABLEAU LINK](https://public.tableau.com/app/profile/akshaya.sivanandhini/viz/ResumeAnalyzer/AnalyzingKeywordDemandandJobMatchScores)]
 
 ![Dashboard screenshot](images/dashboard.png)
 
@@ -135,7 +135,7 @@ resume-jd-fit-analyzer/
 │   ├── keyword_demand_by_role.csv     every keyword by BA / DA / Other
 │   ├── run_info.csv                   when it ran and how many jobs
 │   └── dashboard_data.xlsx            all of the above as sheets, for the dashboard
-└── images/
+└── dashboard/
     └── dashboard.png
 ```
 
@@ -205,4 +205,4 @@ Python, pandas, scikit-learn, spaCy, openpyxl, Google Colab and Tableau Public.
 
 ## About
 
-Built by Akshaya Sivanandhini. Feedback and questions are welcome: [PASTE YOUR LINKEDIN LINK HERE]
+Built by Akshaya. Feedback and questions are welcome: [Plinkedin.com/in/akshaya-sivanandhini]
