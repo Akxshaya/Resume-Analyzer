@@ -1,0 +1,8 @@
+item,value
+run_date,2026-12-06 13:49
+jds_analyzed,20
+ngram_range,"(1, 2)"
+min_jd_count_filter,2
+jds_BA,5
+jds_DA,7
+jds_OTHER,8

@@ -1,0 +1,638 @@
+role_type,keyword,n_words,jd_count,n_jds_in_role,pct_of_role_jds,in_resume
+ALL,data,1,18,20,90.0,True
+ALL,business,1,14,20,70.0,True
+ALL,communication,1,14,20,70.0,True
+ALL,python,1,14,20,70.0,True
+ALL,sql,1,14,20,70.0,True
+ALL,analysis,1,10,20,50.0,False
+ALL,excel,1,10,20,50.0,True
+ALL,reporting,1,10,20,50.0,False
+ALL,visualization,1,10,20,50.0,False
+ALL,analytic,1,9,20,45.0,True
+ALL,analytical,1,9,20,45.0,False
+ALL,quality,1,9,20,45.0,True
+ALL,query,1,9,20,45.0,False
+ALL,stakeholder,1,9,20,45.0,True
+ALL,technology,1,9,20,45.0,True
+ALL,data visualization,2,8,20,40.0,False
+ALL,engineering,1,8,20,40.0,True
+ALL,tableau,1,8,20,40.0,False
+ALL,tool,1,8,20,40.0,True
+ALL,dashboard,1,7,20,35.0,True
+ALL,maintain,1,7,20,35.0,True
+ALL,management,1,7,20,35.0,False
+ALL,process,1,7,20,35.0,True
+ALL,automation,1,6,20,30.0,False
+ALL,cloud,1,6,20,30.0,False
+ALL,data engineering,2,6,20,30.0,False
+ALL,data quality,2,6,20,30.0,False
+ALL,etl,1,6,20,30.0,False
+ALL,insight,1,6,20,30.0,False
+ALL,microsoft,1,6,20,30.0,False
+ALL,modeling,1,6,20,30.0,False
+ALL,project,1,6,20,30.0,True
+ALL,similar,1,6,20,30.0,False
+ALL,actionable,1,5,20,25.0,False
+ALL,ai,1,5,20,25.0,False
+ALL,analyst,1,5,20,25.0,True
+ALL,analyze,1,5,20,25.0,False
+ALL,aws,1,5,20,25.0,False
+ALL,data analysis,2,5,20,25.0,False
+ALL,data modeling,2,5,20,25.0,False
+ALL,database,1,5,20,25.0,False
+ALL,dataset,1,5,20,25.0,True
+ALL,field,1,5,20,25.0,False
+ALL,functional,1,5,20,25.0,True
+ALL,optimize,1,5,20,25.0,False
+ALL,pipeline,1,5,20,25.0,True
+ALL,power_bi,1,5,20,25.0,True
+ALL,requirement,1,5,20,25.0,True
+ALL,science,1,5,20,25.0,True
+ALL,service,1,5,20,25.0,False
+ALL,solution,1,5,20,25.0,True
+ALL,source,1,5,20,25.0,False
+ALL,table,1,5,20,25.0,False
+ALL,technical,1,5,20,25.0,True
+ALL,validation,1,5,20,25.0,False
+ALL,warehousing,1,5,20,25.0,False
+ALL,accuracy,1,4,20,20.0,False
+ALL,actionable insight,2,4,20,20.0,False
+ALL,advanced,1,4,20,20.0,True
+ALL,attention,1,4,20,20.0,False
+ALL,attention detail,2,4,20,20.0,False
+ALL,automate,1,4,20,20.0,False
+ALL,business intelligence,2,4,20,20.0,False
+ALL,clear,1,4,20,20.0,True
+ALL,client,1,4,20,20.0,True
+ALL,computer,1,4,20,20.0,True
+ALL,computer science,2,4,20,20.0,True
+ALL,control,1,4,20,20.0,True
+ALL,cross,1,4,20,20.0,True
+ALL,cross functional,2,4,20,20.0,True
+ALL,data warehousing,2,4,20,20.0,False
+ALL,detail,1,4,20,20.0,False
+ALL,development,1,4,20,20.0,True
+ALL,documentation,1,4,20,20.0,True
+ALL,elt,1,4,20,20.0,False
+ALL,etl elt,2,4,20,20.0,False
+ALL,extraction,1,4,20,20.0,True
+ALL,formula,1,4,20,20.0,False
+ALL,formula pivot,2,4,20,20.0,False
+ALL,google,1,4,20,20.0,False
+ALL,hand,1,4,20,20.0,False
+ALL,information,1,4,20,20.0,False
+ALL,intelligence,1,4,20,20.0,False
+ALL,issue,1,4,20,20.0,True
+ALL,manage,1,4,20,20.0,True
+ALL,model,1,4,20,20.0,False
+ALL,operational,1,4,20,20.0,False
+ALL,pivot,1,4,20,20.0,False
+ALL,pivot table,2,4,20,20.0,False
+ALL,practice,1,4,20,20.0,False
+ALL,processing,1,4,20,20.0,False
+ALL,programming,1,4,20,20.0,False
+ALL,quantitative,1,4,20,20.0,False
+ALL,report,1,4,20,20.0,False
+ALL,scripting,1,4,20,20.0,False
+ALL,support,1,4,20,20.0,False
+ALL,system,1,4,20,20.0,False
+ALL,task,1,4,20,20.0,False
+ALL,translate,1,4,20,20.0,True
+ALL,understand,1,4,20,20.0,False
+ALL,workflow,1,4,20,20.0,False
+ALL,analysis business,2,3,20,15.0,False
+ALL,application,1,3,20,15.0,False
+ALL,azure,1,3,20,15.0,False
+ALL,base,1,3,20,15.0,False
+ALL,check,1,3,20,15.0,False
+ALL,closely,1,3,20,15.0,False
+ALL,creation,1,3,20,15.0,False
+ALL,data processing,2,3,20,15.0,False
+ALL,data source,2,3,20,15.0,False
+ALL,data validation,2,3,20,15.0,False
+ALL,decision,1,3,20,15.0,True
+ALL,development data,2,3,20,15.0,False
+ALL,effective,1,3,20,15.0,False
+ALL,engineer,1,3,20,15.0,False
+ALL,enhance,1,3,20,15.0,False
+ALL,environment,1,3,20,15.0,False
+ALL,excel formula,2,3,20,15.0,False
+ALL,expertise,1,3,20,15.0,False
+ALL,gcp,1,3,20,15.0,False
+ALL,git,1,3,20,15.0,False
+ALL,high,1,3,20,15.0,False
+ALL,identify,1,3,20,15.0,False
+ALL,improve,1,3,20,15.0,False
+ALL,independently,1,3,20,15.0,False
+ALL,integrity,1,3,20,15.0,False
+ALL,internship,1,3,20,15.0,False
+ALL,language,1,3,20,15.0,False
+ALL,large,1,3,20,15.0,False
+ALL,meet,1,3,20,15.0,False
+ALL,microsoft excel,2,3,20,15.0,False
+ALL,mindset,1,3,20,15.0,False
+ALL,pyspark,1,3,20,15.0,False
+ALL,repetitive,1,3,20,15.0,False
+ALL,resolve,1,3,20,15.0,True
+ALL,review,1,3,20,15.0,False
+ALL,senior,1,3,20,15.0,True
+ALL,sql data,2,3,20,15.0,False
+ALL,sql query,2,3,20,15.0,False
+ALL,sql sql,2,3,20,15.0,False
+ALL,statistic,1,3,20,15.0,False
+ALL,statistical,1,3,20,15.0,False
+ALL,store,1,3,20,15.0,False
+ALL,structured,1,3,20,15.0,False
+ALL,studio,1,3,20,15.0,False
+ALL,technique,1,3,20,15.0,False
+ALL,transformation,1,3,20,15.0,False
+ALL,version,1,3,20,15.0,True
+ALL,visualization tool,2,3,20,15.0,False
+ALL,willingness,1,3,20,15.0,False
+ALL,accounting,1,2,20,10.0,False
+ALL,accuracy reliability,2,2,20,10.0,False
+ALL,accurate,1,2,20,10.0,True
+ALL,ai tool,2,2,20,10.0,False
+ALL,airflow,1,2,20,10.0,False
+ALL,analytic business,2,2,20,10.0,False
+ALL,analytical aws,2,2,20,10.0,False
+ALL,api,1,2,20,10.0,False
+ALL,architecture,1,2,20,10.0,False
+ALL,asset,1,2,20,10.0,False
+ALL,automate repetitive,2,2,20,10.0,False
+ALL,aws azure,2,2,20,10.0,False
+ALL,aws service,2,2,20,10.0,False
+ALL,azure gcp,2,2,20,10.0,False
+ALL,business analytic,2,2,20,10.0,False
+ALL,business insight,2,2,20,10.0,False
+ALL,capability,1,2,20,10.0,False
+ALL,certification,1,2,20,10.0,False
+ALL,challenge,1,2,20,10.0,False
+ALL,charting,1,2,20,10.0,False
+ALL,check data,2,2,20,10.0,False
+ALL,cloud aws,2,2,20,10.0,False
+ALL,code,1,2,20,10.0,False
+ALL,collaborative,1,2,20,10.0,False
+ALL,consistency,1,2,20,10.0,True
+ALL,control analytical,2,2,20,10.0,False
+ALL,coursework,1,2,20,10.0,False
+ALL,coursework project,2,2,20,10.0,False
+ALL,crm,1,2,20,10.0,False
+ALL,dashboard development,2,2,20,10.0,False
+ALL,data analytic,2,2,20,10.0,True
+ALL,data clear,2,2,20,10.0,False
+ALL,data extraction,2,2,20,10.0,False
+ALL,data governance,2,2,20,10.0,False
+ALL,data integrity,2,2,20,10.0,False
+ALL,data management,2,2,20,10.0,False
+ALL,data model,2,2,20,10.0,False
+ALL,data pipeline,2,2,20,10.0,False
+ALL,data query,2,2,20,10.0,False
+ALL,data requirement,2,2,20,10.0,False
+ALL,data warehouse,2,2,20,10.0,False
+ALL,debugging,1,2,20,10.0,False
+ALL,definition,1,2,20,10.0,False
+ALL,deliver,1,2,20,10.0,True
+ALL,delivery,1,2,20,10.0,True
+ALL,design,1,2,20,10.0,True
+ALL,developer,1,2,20,10.0,False
+ALL,digital,1,2,20,10.0,False
+ALL,discipline,1,2,20,10.0,False
+ALL,document,1,2,20,10.0,True
+ALL,economics,1,2,20,10.0,False
+ALL,effective communication,2,2,20,10.0,False
+ALL,effectively,1,2,20,10.0,False
+ALL,elt pipeline,2,2,20,10.0,False
+ALL,enable,1,2,20,10.0,False
+ALL,engineering automation,2,2,20,10.0,False
+ALL,engineering data,2,2,20,10.0,False
+ALL,engineering sql,2,2,20,10.0,False
+ALL,english,1,2,20,10.0,False
+ALL,environment communication,2,2,20,10.0,False
+ALL,etl pipeline,2,2,20,10.0,False
+ALL,excel google,2,2,20,10.0,False
+ALL,excel powerpoint,2,2,20,10.0,False
+ALL,exist,1,2,20,10.0,False
+ALL,feature,1,2,20,10.0,False
+ALL,finance,1,2,20,10.0,False
+ALL,financial,1,2,20,10.0,False
+ALL,finding,1,2,20,10.0,False
+ALL,follow,1,2,20,10.0,False
+ALL,foundational,1,2,20,10.0,False
+ALL,foundational tableau,2,2,20,10.0,False
+ALL,gathering,1,2,20,10.0,True
+ALL,git version,2,2,20,10.0,False
+ALL,glue,1,2,20,10.0,False
+ALL,golden,1,2,20,10.0,False
+ALL,google analytic,2,2,20,10.0,False
+ALL,google cloud,2,2,20,10.0,False
+ALL,google sheets,2,2,20,10.0,False
+ALL,governance,1,2,20,10.0,False
+ALL,guidance,1,2,20,10.0,False
+ALL,guidance effective,2,2,20,10.0,False
+ALL,implement,1,2,20,10.0,False
+ALL,improvement,1,2,20,10.0,False
+ALL,industry,1,2,20,10.0,False
+ALL,informatica,1,2,20,10.0,False
+ALL,information technology,2,2,20,10.0,False
+ALL,interest,1,2,20,10.0,False
+ALL,interpret,1,2,20,10.0,False
+ALL,investment,1,2,20,10.0,False
+ALL,key,1,2,20,10.0,False
+ALL,kpi,1,2,20,10.0,False
+ALL,lambda,1,2,20,10.0,False
+ALL,language python,2,2,20,10.0,False
+ALL,large dataset,2,2,20,10.0,False
+ALL,library,1,2,20,10.0,False
+ALL,llms,1,2,20,10.0,False
+ALL,looker,1,2,20,10.0,False
+ALL,looker studio,2,2,20,10.0,False
+ALL,manage data,2,2,20,10.0,False
+ALL,management data,2,2,20,10.0,False
+ALL,mapping,1,2,20,10.0,False
+ALL,market,1,2,20,10.0,False
+ALL,marketing,1,2,20,10.0,False
+ALL,medium,1,2,20,10.0,False
+ALL,metric,1,2,20,10.0,False
+ALL,modeling data,2,2,20,10.0,False
+ALL,monitor,1,2,20,10.0,False
+ALL,multiple,1,2,20,10.0,True
+ALL,non,1,2,20,10.0,False
+ALL,non technical,2,2,20,10.0,False
+ALL,operation,1,2,20,10.0,False
+ALL,operation business,2,2,20,10.0,False
+ALL,optimise,1,2,20,10.0,False
+ALL,optimize sql,2,2,20,10.0,False
+ALL,oracle,1,2,20,10.0,False
+ALL,organisational,1,2,20,10.0,False
+ALL,orient,1,2,20,10.0,False
+ALL,partner,1,2,20,10.0,False
+ALL,power_bi tableau,2,2,20,10.0,False
+ALL,powerpoint,1,2,20,10.0,False
+ALL,powershell,1,2,20,10.0,False
+ALL,powershell scripting,2,2,20,10.0,False
+ALL,practical,1,2,20,10.0,False
+ALL,practice data,2,2,20,10.0,False
+ALL,presentation,1,2,20,10.0,True
+ALL,principle,1,2,20,10.0,False
+ALL,proactive,1,2,20,10.0,False
+ALL,proactive communication,2,2,20,10.0,False
+ALL,procedure,1,2,20,10.0,False
+ALL,produce,1,2,20,10.0,False
+ALL,produce accurate,2,2,20,10.0,False
+ALL,product,1,2,20,10.0,False
+ALL,programming data,2,2,20,10.0,False
+ALL,project management,2,2,20,10.0,False
+ALL,project sql,2,2,20,10.0,False
+ALL,python data,2,2,20,10.0,False
+ALL,python powershell,2,2,20,10.0,False
+ALL,quality check,2,2,20,10.0,False
+ALL,query data,2,2,20,10.0,False
+ALL,record,1,2,20,10.0,True
+ALL,recur,1,2,20,10.0,False
+ALL,recur report,2,2,20,10.0,False
+ALL,redshift,1,2,20,10.0,False
+ALL,reliability,1,2,20,10.0,False
+ALL,report dashboard,2,2,20,10.0,False
+ALL,reporting dashboard,2,2,20,10.0,False
+ALL,reporting microsoft,2,2,20,10.0,False
+ALL,request,1,2,20,10.0,False
+ALL,research,1,2,20,10.0,False
+ALL,risk,1,2,20,10.0,False
+ALL,routine,1,2,20,10.0,False
+ALL,s3,1,2,20,10.0,False
+ALL,sale,1,2,20,10.0,True
+ALL,salesforce,1,2,20,10.0,False
+ALL,scalable,1,2,20,10.0,False
+ALL,science quantitative,2,2,20,10.0,False
+ALL,scripting language,2,2,20,10.0,False
+ALL,sheets,1,2,20,10.0,False
+ALL,snowflake,1,2,20,10.0,False
+ALL,snowflake sql,2,2,20,10.0,False
+ALL,spark,1,2,20,10.0,False
+ALL,sql python,2,2,20,10.0,True
+ALL,ssis,1,2,20,10.0,False
+ALL,standard,1,2,20,10.0,True
+ALL,store procedure,2,2,20,10.0,False
+ALL,strategic,1,2,20,10.0,False
+ALL,table data,2,2,20,10.0,False
+ALL,tableau power_bi,2,2,20,10.0,False
+ALL,tableau similar,2,2,20,10.0,False
+ALL,technology computer,2,2,20,10.0,False
+ALL,testing,1,2,20,10.0,False
+ALL,trend,1,2,20,10.0,True
+ALL,troubleshoot,1,2,20,10.0,False
+ALL,troubleshooting,1,2,20,10.0,False
+ALL,update,1,2,20,10.0,False
+ALL,user,1,2,20,10.0,False
+ALL,validation quality,2,2,20,10.0,False
+ALL,version control,2,2,20,10.0,True
+ALL,view,1,2,20,10.0,False
+ALL,visualization tableau,2,2,20,10.0,False
+ALL,warehouse,1,2,20,10.0,False
+ALL,warehousing etl,2,2,20,10.0,False
+ALL,word,1,2,20,10.0,False
+ALL,word excel,2,2,20,10.0,False
+ALL,workload,1,2,20,10.0,False
+BA,business,1,5,5,100.0,True
+BA,communication,1,5,5,100.0,True
+BA,data,1,4,5,80.0,True
+BA,excel,1,4,5,80.0,True
+BA,field,1,4,5,80.0,False
+BA,microsoft,1,4,5,80.0,False
+BA,project,1,4,5,80.0,True
+BA,sql,1,4,5,80.0,True
+BA,technology,1,4,5,80.0,True
+BA,analysis,1,3,5,60.0,False
+BA,analysis business,2,3,5,60.0,False
+BA,computer,1,3,5,60.0,True
+BA,computer science,2,3,5,60.0,True
+BA,data visualization,2,3,5,60.0,False
+BA,information,1,3,5,60.0,False
+BA,internship,1,3,5,60.0,False
+BA,process,1,3,5,60.0,True
+BA,python,1,3,5,60.0,True
+BA,reporting,1,3,5,60.0,False
+BA,science,1,3,5,60.0,True
+BA,scripting,1,3,5,60.0,False
+BA,stakeholder,1,3,5,60.0,True
+BA,tableau,1,3,5,60.0,False
+BA,task,1,3,5,60.0,False
+BA,tool,1,3,5,60.0,True
+BA,visualization,1,3,5,60.0,False
+BA,ai,1,2,5,40.0,False
+BA,analytic,1,2,5,40.0,True
+BA,analyze,1,2,5,40.0,False
+BA,application,1,2,5,40.0,False
+BA,attention,1,2,5,40.0,False
+BA,attention detail,2,2,5,40.0,False
+BA,automate,1,2,5,40.0,False
+BA,automation,1,2,5,40.0,False
+BA,business intelligence,2,2,5,40.0,False
+BA,charting,1,2,5,40.0,False
+BA,coursework,1,2,5,40.0,False
+BA,coursework project,2,2,5,40.0,False
+BA,data analysis,2,2,5,40.0,False
+BA,data query,2,2,5,40.0,False
+BA,detail,1,2,5,40.0,False
+BA,development,1,2,5,40.0,True
+BA,effective,1,2,5,40.0,False
+BA,effective communication,2,2,5,40.0,False
+BA,effectively,1,2,5,40.0,False
+BA,excel formula,2,2,5,40.0,False
+BA,excel powerpoint,2,2,5,40.0,False
+BA,extraction,1,2,5,40.0,True
+BA,formula,1,2,5,40.0,False
+BA,formula pivot,2,2,5,40.0,False
+BA,foundational,1,2,5,40.0,False
+BA,foundational tableau,2,2,5,40.0,False
+BA,guidance,1,2,5,40.0,False
+BA,guidance effective,2,2,5,40.0,False
+BA,improvement,1,2,5,40.0,False
+BA,information technology,2,2,5,40.0,False
+BA,intelligence,1,2,5,40.0,False
+BA,manage,1,2,5,40.0,True
+BA,management,1,2,5,40.0,False
+BA,microsoft excel,2,2,5,40.0,False
+BA,mindset,1,2,5,40.0,False
+BA,organisational,1,2,5,40.0,False
+BA,pivot,1,2,5,40.0,False
+BA,pivot table,2,2,5,40.0,False
+BA,powerpoint,1,2,5,40.0,False
+BA,powershell,1,2,5,40.0,False
+BA,powershell scripting,2,2,5,40.0,False
+BA,project sql,2,2,5,40.0,False
+BA,python powershell,2,2,5,40.0,False
+BA,quantitative,1,2,5,40.0,False
+BA,query,1,2,5,40.0,False
+BA,reporting microsoft,2,2,5,40.0,False
+BA,requirement,1,2,5,40.0,True
+BA,science quantitative,2,2,5,40.0,False
+BA,sql data,2,2,5,40.0,False
+BA,sql sql,2,2,5,40.0,False
+BA,structured,1,2,5,40.0,False
+BA,system,1,2,5,40.0,False
+BA,table,1,2,5,40.0,False
+BA,technology computer,2,2,5,40.0,False
+BA,willingness,1,2,5,40.0,False
+BA,word,1,2,5,40.0,False
+BA,word excel,2,2,5,40.0,False
+DA,business,1,7,7,100.0,True
+DA,data,1,7,7,100.0,True
+DA,communication,1,6,7,85.7,True
+DA,dashboard,1,6,7,85.7,True
+DA,python,1,6,7,85.7,True
+DA,sql,1,6,7,85.7,True
+DA,analytic,1,5,7,71.4,True
+DA,reporting,1,5,7,71.4,False
+DA,visualization,1,5,7,71.4,False
+DA,analysis,1,4,7,57.1,False
+DA,data visualization,2,4,7,57.1,False
+DA,excel,1,4,7,57.1,True
+DA,functional,1,4,7,57.1,True
+DA,insight,1,4,7,57.1,False
+DA,management,1,4,7,57.1,False
+DA,power_bi,1,4,7,57.1,True
+DA,quality,1,4,7,57.1,True
+DA,tableau,1,4,7,57.1,False
+DA,advanced,1,3,7,42.9,True
+DA,ai,1,3,7,42.9,False
+DA,analytical,1,3,7,42.9,False
+DA,clear,1,3,7,42.9,True
+DA,cross,1,3,7,42.9,True
+DA,cross functional,2,3,7,42.9,True
+DA,data modeling,2,3,7,42.9,False
+DA,data quality,2,3,7,42.9,False
+DA,dataset,1,3,7,42.9,True
+DA,decision,1,3,7,42.9,True
+DA,google,1,3,7,42.9,False
+DA,modeling,1,3,7,42.9,False
+DA,query,1,3,7,42.9,False
+DA,solution,1,3,7,42.9,True
+DA,stakeholder,1,3,7,42.9,True
+DA,studio,1,3,7,42.9,False
+DA,support,1,3,7,42.9,False
+DA,technology,1,3,7,42.9,True
+DA,tool,1,3,7,42.9,True
+DA,translate,1,3,7,42.9,True
+DA,accuracy,1,2,7,28.6,False
+DA,actionable,1,2,7,28.6,False
+DA,actionable insight,2,2,7,28.6,False
+DA,analytic business,2,2,7,28.6,False
+DA,analyze,1,2,7,28.6,False
+DA,architecture,1,2,7,28.6,False
+DA,attention,1,2,7,28.6,False
+DA,attention detail,2,2,7,28.6,False
+DA,automate,1,2,7,28.6,False
+DA,automation,1,2,7,28.6,False
+DA,aws,1,2,7,28.6,False
+DA,business analytic,2,2,7,28.6,False
+DA,business insight,2,2,7,28.6,False
+DA,business intelligence,2,2,7,28.6,False
+DA,closely,1,2,7,28.6,False
+DA,creation,1,2,7,28.6,False
+DA,data analysis,2,2,7,28.6,False
+DA,data analytic,2,2,7,28.6,True
+DA,data clear,2,2,7,28.6,False
+DA,data engineering,2,2,7,28.6,False
+DA,data processing,2,2,7,28.6,False
+DA,data source,2,2,7,28.6,False
+DA,definition,1,2,7,28.6,False
+DA,detail,1,2,7,28.6,False
+DA,digital,1,2,7,28.6,False
+DA,documentation,1,2,7,28.6,True
+DA,enable,1,2,7,28.6,False
+DA,engineering,1,2,7,28.6,True
+DA,english,1,2,7,28.6,False
+DA,environment,1,2,7,28.6,False
+DA,environment communication,2,2,7,28.6,False
+DA,etl,1,2,7,28.6,False
+DA,excel google,2,2,7,28.6,False
+DA,expertise,1,2,7,28.6,False
+DA,finding,1,2,7,28.6,False
+DA,golden,1,2,7,28.6,False
+DA,google analytic,2,2,7,28.6,False
+DA,google sheets,2,2,7,28.6,False
+DA,hand,1,2,7,28.6,False
+DA,independently,1,2,7,28.6,False
+DA,integrity,1,2,7,28.6,False
+DA,intelligence,1,2,7,28.6,False
+DA,interest,1,2,7,28.6,False
+DA,llms,1,2,7,28.6,False
+DA,looker,1,2,7,28.6,False
+DA,looker studio,2,2,7,28.6,False
+DA,maintain,1,2,7,28.6,True
+DA,management data,2,2,7,28.6,False
+DA,marketing,1,2,7,28.6,False
+DA,medium,1,2,7,28.6,False
+DA,microsoft,1,2,7,28.6,False
+DA,model,1,2,7,28.6,False
+DA,modeling data,2,2,7,28.6,False
+DA,optimize,1,2,7,28.6,False
+DA,power_bi tableau,2,2,7,28.6,False
+DA,practice,1,2,7,28.6,False
+DA,presentation,1,2,7,28.6,True
+DA,process,1,2,7,28.6,True
+DA,processing,1,2,7,28.6,False
+DA,programming,1,2,7,28.6,False
+DA,python data,2,2,7,28.6,False
+DA,record,1,2,7,28.6,True
+DA,repetitive,1,2,7,28.6,False
+DA,requirement,1,2,7,28.6,True
+DA,science,1,2,7,28.6,True
+DA,sheets,1,2,7,28.6,False
+DA,similar,1,2,7,28.6,False
+DA,source,1,2,7,28.6,False
+DA,statistic,1,2,7,28.6,False
+DA,strategic,1,2,7,28.6,False
+DA,update,1,2,7,28.6,False
+DA,validation,1,2,7,28.6,False
+OTHER,data,1,7,8,87.5,True
+OTHER,analytical,1,5,8,62.5,False
+OTHER,engineering,1,5,8,62.5,True
+OTHER,maintain,1,5,8,62.5,True
+OTHER,python,1,5,8,62.5,True
+OTHER,quality,1,5,8,62.5,True
+OTHER,service,1,5,8,62.5,False
+OTHER,analyst,1,4,8,50.0,True
+OTHER,cloud,1,4,8,50.0,False
+OTHER,data engineering,2,4,8,50.0,False
+OTHER,etl,1,4,8,50.0,False
+OTHER,issue,1,4,8,50.0,True
+OTHER,pipeline,1,4,8,50.0,True
+OTHER,query,1,4,8,50.0,False
+OTHER,sql,1,4,8,50.0,True
+OTHER,warehousing,1,4,8,50.0,False
+OTHER,analysis,1,3,8,37.5,False
+OTHER,aws,1,3,8,37.5,False
+OTHER,client,1,3,8,37.5,True
+OTHER,communication,1,3,8,37.5,True
+OTHER,control,1,3,8,37.5,True
+OTHER,data quality,2,3,8,37.5,False
+OTHER,data warehousing,2,3,8,37.5,False
+OTHER,database,1,3,8,37.5,False
+OTHER,elt,1,3,8,37.5,False
+OTHER,engineer,1,3,8,37.5,False
+OTHER,etl elt,2,3,8,37.5,False
+OTHER,git,1,3,8,37.5,False
+OTHER,modeling,1,3,8,37.5,False
+OTHER,optimize,1,3,8,37.5,False
+OTHER,resolve,1,3,8,37.5,True
+OTHER,similar,1,3,8,37.5,False
+OTHER,source,1,3,8,37.5,False
+OTHER,stakeholder,1,3,8,37.5,True
+OTHER,technical,1,3,8,37.5,True
+OTHER,accuracy,1,2,8,25.0,False
+OTHER,actionable,1,2,8,25.0,False
+OTHER,actionable insight,2,2,8,25.0,False
+OTHER,airflow,1,2,8,25.0,False
+OTHER,analytic,1,2,8,25.0,True
+OTHER,analytical aws,2,2,8,25.0,False
+OTHER,asset,1,2,8,25.0,False
+OTHER,automation,1,2,8,25.0,False
+OTHER,aws azure,2,2,8,25.0,False
+OTHER,aws service,2,2,8,25.0,False
+OTHER,azure,1,2,8,25.0,False
+OTHER,azure gcp,2,2,8,25.0,False
+OTHER,base,1,2,8,25.0,False
+OTHER,business,1,2,8,25.0,True
+OTHER,check,1,2,8,25.0,False
+OTHER,cloud aws,2,2,8,25.0,False
+OTHER,code,1,2,8,25.0,False
+OTHER,control analytical,2,2,8,25.0,False
+OTHER,data model,2,2,8,25.0,False
+OTHER,data modeling,2,2,8,25.0,False
+OTHER,data pipeline,2,2,8,25.0,False
+OTHER,data validation,2,2,8,25.0,False
+OTHER,document,1,2,8,25.0,True
+OTHER,engineering sql,2,2,8,25.0,False
+OTHER,enhance,1,2,8,25.0,False
+OTHER,etl pipeline,2,2,8,25.0,False
+OTHER,excel,1,2,8,25.0,True
+OTHER,feature,1,2,8,25.0,False
+OTHER,financial,1,2,8,25.0,False
+OTHER,gcp,1,2,8,25.0,False
+OTHER,git version,2,2,8,25.0,False
+OTHER,glue,1,2,8,25.0,False
+OTHER,hand,1,2,8,25.0,False
+OTHER,high,1,2,8,25.0,False
+OTHER,informatica,1,2,8,25.0,False
+OTHER,insight,1,2,8,25.0,False
+OTHER,investment,1,2,8,25.0,False
+OTHER,lambda,1,2,8,25.0,False
+OTHER,market,1,2,8,25.0,False
+OTHER,model,1,2,8,25.0,False
+OTHER,operational,1,2,8,25.0,False
+OTHER,optimize sql,2,2,8,25.0,False
+OTHER,practice,1,2,8,25.0,False
+OTHER,proactive,1,2,8,25.0,False
+OTHER,proactive communication,2,2,8,25.0,False
+OTHER,procedure,1,2,8,25.0,False
+OTHER,process,1,2,8,25.0,True
+OTHER,pyspark,1,2,8,25.0,False
+OTHER,query data,2,2,8,25.0,False
+OTHER,redshift,1,2,8,25.0,False
+OTHER,report,1,2,8,25.0,False
+OTHER,reporting,1,2,8,25.0,False
+OTHER,s3,1,2,8,25.0,False
+OTHER,snowflake,1,2,8,25.0,False
+OTHER,snowflake sql,2,2,8,25.0,False
+OTHER,solution,1,2,8,25.0,True
+OTHER,spark,1,2,8,25.0,False
+OTHER,sql query,2,2,8,25.0,False
+OTHER,standard,1,2,8,25.0,True
+OTHER,statistical,1,2,8,25.0,False
+OTHER,store,1,2,8,25.0,False
+OTHER,store procedure,2,2,8,25.0,False
+OTHER,system,1,2,8,25.0,False
+OTHER,table,1,2,8,25.0,False
+OTHER,technology,1,2,8,25.0,True
+OTHER,testing,1,2,8,25.0,False
+OTHER,tool,1,2,8,25.0,True
+OTHER,transformation,1,2,8,25.0,False
+OTHER,understand,1,2,8,25.0,False
+OTHER,validation,1,2,8,25.0,False
+OTHER,version,1,2,8,25.0,True
+OTHER,version control,2,2,8,25.0,True
+OTHER,visualization,1,2,8,25.0,False
+OTHER,workflow,1,2,8,25.0,False
