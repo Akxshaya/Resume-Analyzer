@@ -6,7 +6,7 @@ The tool reads my resume and a spreadsheet of job descriptions. It gives every j
 
 **Live dashboard:** [TABLEAU LINK](https://public.tableau.com/app/profile/akshaya.sivanandhini/viz/ResumeAnalyzer/AnalyzingKeywordDemandandJobMatchScores)]
 
-![Dashboard screenshot](images/dashboard.png)
+![Dashboard screenshot](dashboard/dashboard.png)
 
 ---
 
